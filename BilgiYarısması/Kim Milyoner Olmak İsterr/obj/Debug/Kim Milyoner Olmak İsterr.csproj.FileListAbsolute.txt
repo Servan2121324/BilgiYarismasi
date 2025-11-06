@@ -1,0 +1,7 @@
+C:\Users\Lenova\Desktop\c#\Kim Milyoner Olmak İsterr\Kim Milyoner Olmak İsterr\bin\Debug\Kim Milyoner Olmak İsterr.exe.config
+C:\Users\Lenova\Desktop\c#\Kim Milyoner Olmak İsterr\Kim Milyoner Olmak İsterr\bin\Debug\Kim Milyoner Olmak İsterr.exe
+C:\Users\Lenova\Desktop\c#\Kim Milyoner Olmak İsterr\Kim Milyoner Olmak İsterr\bin\Debug\Kim Milyoner Olmak İsterr.pdb
+C:\Users\Lenova\Desktop\c#\Kim Milyoner Olmak İsterr\Kim Milyoner Olmak İsterr\obj\Debug\Kim Milyoner Olmak İsterr.csproj.AssemblyReference.cache
+C:\Users\Lenova\Desktop\c#\Kim Milyoner Olmak İsterr\Kim Milyoner Olmak İsterr\obj\Debug\Kim Milyoner Olmak İsterr.csproj.CoreCompileInputs.cache
+C:\Users\Lenova\Desktop\c#\Kim Milyoner Olmak İsterr\Kim Milyoner Olmak İsterr\obj\Debug\Kim Milyoner Olmak İsterr.exe
+C:\Users\Lenova\Desktop\c#\Kim Milyoner Olmak İsterr\Kim Milyoner Olmak İsterr\obj\Debug\Kim Milyoner Olmak İsterr.pdb
